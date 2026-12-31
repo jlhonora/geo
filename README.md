@@ -1,7 +1,20 @@
 Chile in GeoJSON format
 =======================
 
-Taken from http://siit2.bcn.cl/mapas_vectoriales/index_html/
+Source: [División Política Administrativa 2023](https://www.geoportal.cl/geoportal/catalog/36391/Divisi%C3%B3n%20Pol%C3%ADtica%20Administrativa%202023),
+published by SUBDERE through IDE Chile (published 2023-09-29, 1:50,000, SIRGAS-Chile).
+Simplified to about 10 meters. It does not include the Antártica commune.
+
+To regenerate the files, follow the instructions at the top of `update.py`.
+
+`zona_sin_demarcar` is not part of that source. It comes from the original 2014
+data, taken from the Biblioteca del Congreso Nacional
+(http://siit2.bcn.cl/mapas_vectoriales/index_html/, now offline; its current page is
+https://www.bcn.cl/siit/mapas_vectoriales).
+
+The source asks publications to carry this notice: "Autorizada su circulación por
+Resolución Nº50 del 2019 de la Dirección Nacional de Fronteras y Límites del Estado".
+It also says that derived products must be reviewed and validated by DIFROL.
 
 To convert from a shapefile object to GeoJSON use
 
